@@ -9,14 +9,89 @@
 
 ## 2️⃣ Reglas del flujo (cómo se hacen los updates)
 
-🔹 Ramas personales (emilce_robles, federico_mas, etc.)
-* Cada dev trabaja siempre en su rama personal.
-* Antes de empezar algo nuevo:
-* Hace git pull de dev-branch.
-* Actualiza su rama desde dev-branch (merge o rebase).
-* Cuando termina una tarea:
-* Hace PR / merge de su rama → dev-branch.
-* Debe avisar al equipo (por ejemplo en el canal de proyecto o en la daily).
+🔹 1. Ramas personales (emilce_robles, federico_mas, etc.)
+
+Cada desarrollador trabaja exclusivamente en su propia rama personal.
+Ejemplos de nombres de ramas:
+* emilce_robles
+* federico_mas
+* mariano_rivas
+* rocio_martinez
+
+🔹 2. Antes de empezar a trabajar
+
+Siempre debemos asegurarnos de tener el código actualizado.
+
+Paso 1 — Ir a tu rama personal
+git checkout emilce_robles
+
+Paso 2 — Traer lo último del servidor
+git pull
+
+Paso 3 — Actualizar tu rama con los cambios más nuevos de dev-branch
+
+📌 Esta es la opción que vos elegiste, simple y clara:
+git pull origin dev-branch
+
+Esto traerá todo lo nuevo que hay en dev-branch y lo mezclará automáticamente con tu rama personal.
+
+💡 Recomendación: si hay conflictos, pedir ayuda al equipo.
+Es normal que pasen.
+
+
+🔹 3. Mientras trabajás
+
+Hacé commits claros cada vez que completes una parte del trabajo.
+
+Guardar cambios:
+git add .
+git commit -m "Feat: agrego formulario de login con validación"
+
+
+Ejemplos de mensajes de commit útiles:
+* "Fix: corregido error en el componente product-card"
+* "Feat: agrego nueva sección de perfil"
+* "Refactor: limpio código duplicado en navbar"
+* "Style: mejoro estilos del botón de registro"
+
+📌 Un commit = un avance concreto y entendible.
+
+🔹 4. Cuando terminás tu tarea
+
+Paso 1 — Guardar los cambios
+git add .
+git commit -m "Descripción clara de la tarea completada"
+
+Paso 2 — Subir tus cambios
+git push
+
+Paso 3 — Crear un Pull Request hacia dev-branch
+
+En GitHub:
+1. Entrar al repo.
+1. Hacer clic en "Compare & pull request".
+1. Seleccionar:
+1. From: tu rama personal
+1. To: dev-branch
+1. Escribir un título claro.
+1. Crear el PR.
+
+Paso 4 — Avisar al equipo
+
+
+
+🔹 5. Flujo del equipo (dev → release → main)
+
+Estas fusiones se hacen solo en reuniones:
+
+dev-branch → release
+Se actualiza cuando todos revisan y aprueban los cambios.
+
+release → main
+Es la versión final y estable del proyecto.
+
+Nadie trabaja directo en release ni main.
+
 
 🔹 Rama de integración: dev-branch
 * Recibe los cambios de todas las ramas personales.
