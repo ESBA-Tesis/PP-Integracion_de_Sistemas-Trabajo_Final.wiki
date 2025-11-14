@@ -22,16 +22,16 @@ Ejemplos de nombres de ramas:
 
 Siempre debemos asegurarnos de tener el código actualizado.
 
-Paso 1 — Ir a tu rama personal
-git checkout emilce_robles
+Paso 1 — Ir a tu rama personal:
+* **git checkout emilce_robles**
 
-Paso 2 — Traer lo último del servidor
-git pull
+Paso 2 — Traer lo último del servidor:
+* **git pull**
 
 Paso 3 — Actualizar tu rama con los cambios más nuevos de dev-branch
 
-📌 Esta es la opción que vos elegiste, simple y clara:
-git pull origin dev-branch
+📌 Ejemplo:
+* **git pull origin dev-branch**
 
 Esto traerá todo lo nuevo que hay en dev-branch y lo mezclará automáticamente con tu rama personal.
 
@@ -44,8 +44,8 @@ Es normal que pasen.
 Hacé commits claros cada vez que completes una parte del trabajo.
 
 Guardar cambios:
-git add .
-git commit -m "Feat: agrego formulario de login con validación"
+* **git add .**
+* **git commit -m "Feat: agrego formulario de login con validación"**
 
 
 Ejemplos de mensajes de commit útiles:
@@ -59,11 +59,11 @@ Ejemplos de mensajes de commit útiles:
 🔹 4. Cuando terminás tu tarea
 
 Paso 1 — Guardar los cambios
-git add .
-git commit -m "Descripción clara de la tarea completada"
+* **git add .**
+* **git commit -m "Descripción clara de la tarea completada"**
 
 Paso 2 — Subir tus cambios
-git push
+* ** git push**
 
 Paso 3 — Crear un Pull Request hacia dev-branch
 
